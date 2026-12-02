@@ -24,6 +24,8 @@ I used AI-assisted animation and synthetic character voices. I made the calls on
 4. **Edit and captions:** tighten timing, keep captions readable, and verify dialogue against the finished cut.
 5. **Release QA:** review the title, description, thumbnail, disclosures, links, and public playback.
 
+The most important production decision is whether a generated shot serves the story and preserves continuity, rather than whether it looks impressive in isolation. The final edit, captions, and release checks are separate quality gates.
+
 See [production notes](docs/PRODUCTION_NOTES.md) for the practical review checklist used in this showcase.
 
 ## What you can try here
@@ -45,6 +47,10 @@ Convert the included captions with:
 python3 tools/vtt_to_text.py captions/episode-01.en.vtt
 ```
 
-## Scope and privacy
+## Project status and limitations
 
 This is not the complete production archive. It does not include unreleased episodes, private prompts, model credentials, full-resolution production sources, voice assets, or internal channel analytics. The linked public episode is the released result; the included tool is a small standalone portfolio example.
+
+## More of my work
+
+[Portfolio](https://jay-clites-work-archive.the-fi9der.chatgpt.site) · [GitHub profile](https://github.com/c0in-my9r) · [LinkedIn](https://www.linkedin.com/in/justin-clites/)
